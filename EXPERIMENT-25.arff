@@ -1,0 +1,11 @@
+@relation experiment_25
+
+@attribute feature1 numeric
+@attribute feature2 numeric
+@attribute class {A,B}
+
+@data
+1,2,A
+2,3,B
+3,4,A
+4,5,B
